@@ -1,0 +1,4 @@
+# Okiva: the backend (devices, circles, heartbeats, the watch).
+api.okiva.lechdigital.nl {
+	reverse_proxy okiva-api:8080
+}
