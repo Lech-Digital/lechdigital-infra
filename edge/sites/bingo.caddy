@@ -1,0 +1,4 @@
+# Called It! Party Bingo: Google Play purchase checks (Meeting Bingo repo, server/).
+api.bingo.lechdigital.nl {
+	reverse_proxy bingo-api:8080
+}
